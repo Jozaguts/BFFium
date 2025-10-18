@@ -1,6 +1,8 @@
 <template>
   <div>
-    <NuxtRouteAnnouncer />
-    <NuxtWelcome />
+    <NuxtPwaAssets />
+
+    <!-- 👇 Aquí se renderizan tus páginas -->
+    <NuxtPage />
   </div>
 </template>
